@@ -1,22 +1,8 @@
 {
   "name": "hormozi-marketing",
   "version": "1.0.0",
-  "description": "Create irresistible marketing assets using Alex Hormozi's proven frameworks from $100M Offers, $100M Leads, and Gym Launch Secrets. Generate Grand Slam Offers, VSLs, sales pages, email sequences, lead magnets, ad scripts, webinar funnels, outbound sequences, referral systems, and more.",
+  "description": "Create marketing assets using Alex Hormozi frameworks",
   "author": {
     "name": "High Value LLC"
-  },
-  "homepage": "https://github.com/highvalue-llc/hormozi-skill",
-  "repository": "https://github.com/highvalue-llc/hormozi-skill",
-  "keywords": [
-    "hormozi",
-    "marketing",
-    "copywriting",
-    "sales",
-    "offers",
-    "leads",
-    "funnel",
-    "VSL",
-    "email",
-    "ads"
-  ]
+  }
 }

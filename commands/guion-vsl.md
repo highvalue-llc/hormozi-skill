@@ -1,5 +1,5 @@
 ---
-description: Escribe un guion VSL completo con el framework de 10 actos de Hormozi
+description: Escribe guion VSL con 10 actos de Hormozi
 argument-hint: [producto o servicio]
 ---
 

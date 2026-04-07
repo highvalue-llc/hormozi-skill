@@ -1,5 +1,5 @@
 ---
-description: Audita y mejora cualquier copy usando el checklist de 40 puntos de Hormozi
+description: Audita copy con checklist de 40 puntos
 argument-hint: [pega tu copy aqui]
 ---
 

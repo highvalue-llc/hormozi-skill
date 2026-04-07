@@ -1,5 +1,5 @@
 ---
-description: Crea un script de ventas CLOSER completo para llamadas o Zoom
+description: Crea script de ventas CLOSER para calls
 argument-hint: [producto o servicio]
 ---
 

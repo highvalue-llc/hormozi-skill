@@ -1,5 +1,5 @@
 ---
-description: Crea una secuencia completa de emails de venta con frameworks Hormozi
+description: Crea secuencia de emails con Hormozi
 argument-hint: [producto o servicio]
 ---
 

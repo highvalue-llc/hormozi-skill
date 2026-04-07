@@ -1,5 +1,5 @@
 ---
-description: Disena un lead magnet irresistible con el framework de Hormozi
+description: Disena un lead magnet con Hormozi
 argument-hint: [nicho o tema]
 ---
 

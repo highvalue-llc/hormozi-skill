@@ -1,5 +1,5 @@
 ---
-description: Escribe una pagina de ventas completa con los 12 bloques de Hormozi
+description: Escribe pagina de ventas con 12 bloques
 argument-hint: [producto o servicio]
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Crea scripts de anuncios pagados con frameworks Hormozi
+description: Crea scripts de anuncios con Hormozi
 argument-hint: [producto o servicio]
 ---
 

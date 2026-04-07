@@ -1,20 +1,6 @@
 ---
 name: hormozi-marketing
-description: >
-  The definitive skill for creating high-converting marketing assets using Alex Hormozi's
-  frameworks from $100M Offers, $100M Leads, and Gym Launch Secrets. Use this skill ALWAYS
-  when the user asks to: create an offer, write a hook, build a sales page, write a VSL script,
-  create an email sequence, design a lead magnet, write ad copy, create a webinar script,
-  build an outbound sequence, design a referral program, write a guarantee, create pricing
-  strategy, name an offer, write a sales script, create a content strategy for lead generation,
-  build a value ladder, design a marketing funnel, review or improve copy, write persuasive
-  content, create a landing page, write a cold outreach message, design an upsell/downsell,
-  create a free offer strategy, or any task involving marketing copy, sales assets,
-  customer acquisition, or monetization strategy. Also trigger when the user mentions
-  "Hormozi", "Grand Slam Offer", "value equation", "$100M Offers", "$100M Leads",
-  "Gym Launch Secrets", or wants help making an "irresistible offer". If the user is
-  building anything related to marketing, sales, offers, funnels, copy, or customer
-  acquisition — use this skill.
+description: "Create high-converting marketing assets using Alex Hormozi frameworks from 100M Offers, 100M Leads, and Gym Launch Secrets. Use ALWAYS when the user asks to: create an offer, write hooks, build a sales page, write a VSL script, email sequence, lead magnet, ad copy, webinar script, outbound sequence, referral program, guarantee, pricing, sales script, content strategy, value ladder, marketing funnel, review copy, landing page, cold outreach, upsell/downsell, or any marketing copy and sales assets. Also trigger when mentioning Hormozi, Grand Slam Offer, value equation, or irresistible offer. If the user is building anything related to marketing, sales, offers, funnels, copy, or customer acquisition - use this skill."
 version: 1.0.0
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Crea una Grand Slam Offer irresistible con el framework de Hormozi
+description: Crea una Grand Slam Offer con Hormozi
 argument-hint: [producto o servicio]
 ---
 

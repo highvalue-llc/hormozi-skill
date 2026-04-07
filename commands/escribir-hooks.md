@@ -1,5 +1,5 @@
 ---
-description: Genera 7 hooks de alto impacto usando los frameworks de Hormozi
+description: Genera 7 hooks de alto impacto con Hormozi
 argument-hint: [tema o producto]
 ---
 
