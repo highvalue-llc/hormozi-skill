@@ -1,89 +1,101 @@
-# Hormozi Marketing Brain — Claude Code Skill
+# Hormozi Marketing Skill
 
-Una skill para Claude Code que carga todos los frameworks de marketing de Alex Hormozi ($100M Offers, $100M Leads) directamente en tu sesión.
+The most comprehensive marketing asset creator based on Alex Hormozi's proven frameworks from **$100M Offers**, **$100M Leads**, and **Gym Launch Secrets**.
 
-Una vez instalada, Claude aplica automáticamente las reglas de Hormozi cada vez que le pedís escribir copy, guiones, páginas de venta, emails u hooks.
+Create irresistible offers, high-converting copy, and complete marketing funnels — all powered by the frameworks that built a $100M+ portfolio.
 
----
+## What's Inside
 
-## Qué incluye
+### Skill: Hormozi Marketing Asset Creator
 
-- ✅ Grand Slam Offer framework completo
-- ✅ Value Equation (la fórmula del valor)
-- ✅ 5 tipos de hooks que más convierten
-- ✅ Estructura de VSL (Video Sales Letter) de 8 pasos
-- ✅ Email de ventas en 7 partes
-- ✅ Página de ventas completa (10 bloques)
-- ✅ Lead Magnet perfecto
-- ✅ Reglas universales de copy
-- ✅ Palabras y frases prohibidas
+A complete marketing brain with 5 deep-reference guides:
 
----
+| Reference | Frameworks |
+|-----------|------------|
+| **Offer Architecture** | Grand Slam Offer, Value Equation, Pricing, Bonus Stack, Guarantee Stack, Scarcity/Urgency, M-A-G-I-C Naming, Value Ladder |
+| **Lead Generation** | Core Four (Warm Outreach, Cold Outreach, Content, Paid Ads), Lead Magnets, Dream 100, Referral Engine, Ad Creative System |
+| **Sales Copy** | 12-Block Sales Page, 10-Act VSL, CLOSER Script, Email Sequences, Webinar Script, Ad Copy Formulas, Testimonial Framework |
+| **Hooks & Headlines** | 7-Type Hook Arsenal, Pattern Interrupts, M-A-G-I-C Naming, 50+ Headline Formulas, CTA Formulas, Hook Scoring System |
+| **Copy Rules** | 40-Point Audit Checklist, Hormozi Voice Rules, Feature-Benefit-Outcome Translation, Before/After Framework, Objection Handling, 10 Copy Formulas |
 
-## Instalación (2 minutos)
+### 9 Slash Commands
 
-### Opción A — Para un proyecto específico
+| Command | What it does |
+|---------|-------------|
+| `/crear-oferta` | Build a complete Grand Slam Offer with value stack and pricing |
+| `/escribir-hooks` | Generate 7 scored hooks (one per type) ranked by impact |
+| `/pagina-ventas` | Write a full 12-block sales page |
+| `/guion-vsl` | Create a 10-act video sales letter script with timing |
+| `/emails-venta` | Build 5-email sales or 7-email nurture sequences |
+| `/lead-magnet` | Design a lead magnet with opt-in page and follow-up |
+| `/revisar-copy` | Run a 40-point copy audit with specific rewrites |
+| `/script-ventas` | Create a CLOSER sales script with objection handling |
+| `/anuncios` | Generate 3 ad variations in multiple lengths |
+
+## Installation
+
+### As a Cowork Plugin
+
+Download the `.plugin` file from releases and install it in Claude Cowork.
+
+### As a Claude Code Skill
 
 ```bash
-# 1. Clonar la skill
 git clone https://github.com/highvalue-llc/hormozi-skill.git
 cd hormozi-skill
-
-# 2. Iniciar Claude Code en esa carpeta
-claude
 ```
 
-Claude Code cargará el `CLAUDE.md` automáticamente y ya tendrá el cerebro de Hormozi activo.
+Then add this to your Claude Code project or global settings.
 
-### Opción B — Global (disponible en todos tus proyectos)
+### Manual Installation
 
-```bash
-# Copiar el CLAUDE.md a tu carpeta global de Claude Code
-cp CLAUDE.md ~/.claude/CLAUDE.md
-```
+Copy the `skills/hormozi-marketing/` folder to your `.claude/skills/` directory.
 
-O si ya tenés un `~/.claude/CLAUDE.md`, agregá el contenido al final.
-
-### Opción C — En tu proyecto existente
-
-```bash
-# Copiar el CLAUDE.md a tu proyecto actual
-cp CLAUDE.md /ruta/a/tu/proyecto/CLAUDE.md
-```
-
----
-
-## Cómo usarla
-
-Una vez instalada, pedile a Claude Code lo que necesitás:
+## Usage Examples
 
 ```
-"Escribime 5 hooks para vender [tu producto]"
-"Armame una Grand Slam Offer para [tu servicio]"
-"Haceme un guión VSL de 3 minutos para [tu oferta]"
-"Revisá este copy y mejoralo con la Value Equation"
-"Escribime un email de ventas para [tu producto]"
-"Creá la estructura completa de mi página de ventas"
+/crear-oferta coaching de productividad para founders de startups
+/escribir-hooks curso de email marketing para e-commerce
+/pagina-ventas software de automatizacion para agencias
+/guion-vsl programa de mentorias para coaches
+/emails-venta lanzamiento de curso online de IA
+/lead-magnet marketing digital para restaurantes
+/revisar-copy [pega tu copy aqui]
+/script-ventas consultoria de transformacion digital
+/anuncios app de fitness con IA personalizada
 ```
 
----
+## Core Frameworks
 
-## Ejemplos de output
+### The Value Equation (Foundation)
 
-**Sin la skill:**
-> "Te ayudamos a crecer en redes sociales con estrategias de calidad."
+```
+         Dream Outcome x Perceived Likelihood
+Value = ─────────────────────────────────────────
+         Time Delay x Effort & Sacrifice
+```
 
-**Con la skill:**
-> "De 0 a 10.000 seguidores en 90 días o te devuelvo el dinero. Sin publicidad paga. Sin bailar en TikTok."
+Every asset maximizes the numerator and minimizes the denominator.
 
----
+### The Grand Slam Offer
 
-## Recursos de Hormozi
+An offer so good people feel stupid saying no. Built with: Dream Outcome + Delivery Vehicles + Bonus Stack + Guarantee + Scarcity/Urgency + M-A-G-I-C Name.
 
-- 📖 [$100M Offers](https://www.acquisition.com/books)
-- 📖 [$100M Leads](https://www.acquisition.com/books)
-- 🎥 [@AlexHormozi en YouTube](https://youtube.com/@AlexHormozi)
+### The Core Four (Lead Generation)
 
----
+1. **Warm Outreach** — People who know you
+2. **Cold Outreach** — Strangers, one-to-one
+3. **Content** — One-to-many, free
+4. **Paid Ads** — One-to-many, paid
 
-Skill creada por [High Value Digital](https://highvalue.digital) · Powered by [Claude Code](https://claude.ai/code)
+Plus Lead Getters: Customers (referrals), Employees, Agencies, Affiliates/Partners.
+
+## Author
+
+**High Value LLC** — [@soynicolassosa](https://instagram.com/soynicolassosa)
+
+Built with frameworks from Alex Hormozi's Acquisition.com book series.
+
+## License
+
+MIT
