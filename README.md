@@ -1,57 +1,50 @@
 # Hormozi Marketing Skill
 
-The most comprehensive marketing asset creator based on Alex Hormozi's proven frameworks from **$100M Offers**, **$100M Leads**, and **Gym Launch Secrets**.
+La skill de marketing mas completa basada en los frameworks probados de Alex Hormozi de **$100M Offers**, **$100M Leads** y **Gym Launch Secrets**.
 
-Create irresistible offers, high-converting copy, and complete marketing funnels — all powered by the frameworks that built a $100M+ portfolio.
+Crea ofertas irresistibles, copy que convierte y funnels de marketing completos — todo con los frameworks que construyeron un portafolio de $100M+.
 
-## What's Inside
+## Que incluye
 
-### Skill: Hormozi Marketing Asset Creator
+### Skill: Creador de Activos de Marketing Hormozi
 
-A complete marketing brain with 5 deep-reference guides:
+Un cerebro de marketing completo con 5 guias de referencia profundas:
 
-| Reference | Frameworks |
+| Referencia | Frameworks |
 |-----------|------------|
-| **Offer Architecture** | Grand Slam Offer, Value Equation, Pricing, Bonus Stack, Guarantee Stack, Scarcity/Urgency, M-A-G-I-C Naming, Value Ladder |
-| **Lead Generation** | Core Four (Warm Outreach, Cold Outreach, Content, Paid Ads), Lead Magnets, Dream 100, Referral Engine, Ad Creative System |
-| **Sales Copy** | 12-Block Sales Page, 10-Act VSL, CLOSER Script, Email Sequences, Webinar Script, Ad Copy Formulas, Testimonial Framework |
-| **Hooks & Headlines** | 7-Type Hook Arsenal, Pattern Interrupts, M-A-G-I-C Naming, 50+ Headline Formulas, CTA Formulas, Hook Scoring System |
-| **Copy Rules** | 40-Point Audit Checklist, Hormozi Voice Rules, Feature-Benefit-Outcome Translation, Before/After Framework, Objection Handling, 10 Copy Formulas |
+| **Arquitectura de Ofertas** | Grand Slam Offer, Ecuacion de Valor, Pricing, Bonus Stack, Garantias, Escasez/Urgencia, Formula M-A-G-I-C, Value Ladder |
+| **Generacion de Leads** | Core Four (Alcance Calido, Alcance Frio, Contenido, Ads Pagados), Lead Magnets, Dream 100, Motor de Referidos, Sistema de Creativos |
+| **Copy de Ventas** | Pagina de Ventas 12 Bloques, VSL 10 Actos, Script CLOSER, Secuencias de Email, Script de Webinar, Formulas de Ads, Testimonios |
+| **Hooks y Headlines** | Arsenal de 7 Tipos de Hooks, Pattern Interrupts, Formula M-A-G-I-C, 50+ Formulas de Headlines, Formulas de CTA, Sistema de Scoring |
+| **Reglas de Copy** | Checklist de Auditoria 40 Puntos, Reglas de Voz Hormozi, Traduccion Feature-Beneficio-Resultado, Framework Antes/Despues, Manejo de Objeciones, 10 Formulas de Copy |
 
-### 9 Slash Commands
+### 9 Comandos
 
-| Command | What it does |
-|---------|-------------|
-| `/crear-oferta` | Build a complete Grand Slam Offer with value stack and pricing |
-| `/escribir-hooks` | Generate 7 scored hooks (one per type) ranked by impact |
-| `/pagina-ventas` | Write a full 12-block sales page |
-| `/guion-vsl` | Create a 10-act video sales letter script with timing |
-| `/emails-venta` | Build 5-email sales or 7-email nurture sequences |
-| `/lead-magnet` | Design a lead magnet with opt-in page and follow-up |
-| `/revisar-copy` | Run a 40-point copy audit with specific rewrites |
-| `/script-ventas` | Create a CLOSER sales script with objection handling |
-| `/anuncios` | Generate 3 ad variations in multiple lengths |
+| Comando | Que hace |
+|---------|----------|
+| `/crear-oferta` | Construye una Grand Slam Offer completa con value stack y pricing |
+| `/escribir-hooks` | Genera 7 hooks puntuados (uno por tipo) rankeados por impacto |
+| `/pagina-ventas` | Escribe una pagina de ventas completa con 12 bloques |
+| `/guion-vsl` | Crea un guion de video de ventas de 10 actos con tiempos |
+| `/emails-venta` | Construye secuencia de 5 emails de venta o 7 de nurture |
+| `/lead-magnet` | Disena un lead magnet con pagina de opt-in y seguimiento |
+| `/revisar-copy` | Ejecuta auditoria de 40 puntos con reescrituras especificas |
+| `/script-ventas` | Crea un script de ventas CLOSER con manejo de objeciones |
+| `/anuncios` | Genera 3 variaciones de anuncios en multiples duraciones |
 
-## Installation
+## Instalacion
 
-### As a Cowork Plugin
+### Como Skill en Claude (Cowork)
 
-Download the `.plugin` file from releases and install it in Claude Cowork.
+1. Descarga el archivo `.skill` desde releases
+2. Abrelo en Claude y presiona "Guardar habilidad"
+3. Listo — la skill se activa automaticamente cuando pidas cualquier activo de marketing
 
-### As a Claude Code Skill
+### Instalacion Manual
 
-```bash
-git clone https://github.com/highvalue-llc/hormozi-skill.git
-cd hormozi-skill
-```
+Copia la carpeta `skills/hormozi-marketing/` a tu directorio `.claude/skills/`.
 
-Then add this to your Claude Code project or global settings.
-
-### Manual Installation
-
-Copy the `skills/hormozi-marketing/` folder to your `.claude/skills/` directory.
-
-## Usage Examples
+## Ejemplos de Uso
 
 ```
 /crear-oferta coaching de productividad para founders de startups
@@ -65,37 +58,47 @@ Copy the `skills/hormozi-marketing/` folder to your `.claude/skills/` directory.
 /anuncios app de fitness con IA personalizada
 ```
 
-## Core Frameworks
+Tambien puedes simplemente pedirle a Claude cosas como:
 
-### The Value Equation (Foundation)
+- "Crea una oferta irresistible para mi curso de programacion"
+- "Escribe hooks para mi agencia de marketing"
+- "Revisa este copy y dime que mejorar"
+- "Necesito una pagina de ventas para mi SaaS"
+- "Arma una secuencia de emails para lanzar mi producto"
+
+La skill se activa automaticamente sin necesidad de usar comandos.
+
+## Frameworks Principales
+
+### La Ecuacion de Valor (Base de Todo)
 
 ```
-         Dream Outcome x Perceived Likelihood
-Value = ─────────────────────────────────────────
-         Time Delay x Effort & Sacrifice
+              Resultado Sonado x Probabilidad Percibida
+Valor = ──────────────────────────────────────────────────
+              Tiempo de Espera x Esfuerzo y Sacrificio
 ```
 
-Every asset maximizes the numerator and minimizes the denominator.
+Cada activo maximiza el numerador y minimiza el denominador.
 
-### The Grand Slam Offer
+### La Grand Slam Offer
 
-An offer so good people feel stupid saying no. Built with: Dream Outcome + Delivery Vehicles + Bonus Stack + Guarantee + Scarcity/Urgency + M-A-G-I-C Name.
+Una oferta tan buena que el cliente se siente tonto si no la acepta. Construida con: Resultado Sonado + Vehiculos de Entrega + Stack de Bonos + Garantia + Escasez/Urgencia + Nombre M-A-G-I-C.
 
-### The Core Four (Lead Generation)
+### Los Core Four (Generacion de Leads)
 
-1. **Warm Outreach** — People who know you
-2. **Cold Outreach** — Strangers, one-to-one
-3. **Content** — One-to-many, free
-4. **Paid Ads** — One-to-many, paid
+1. **Alcance Calido** — Gente que ya te conoce
+2. **Alcance Frio** — Desconocidos, uno a uno
+3. **Contenido** — Uno a muchos, gratis
+4. **Ads Pagados** — Uno a muchos, de pago
 
-Plus Lead Getters: Customers (referrals), Employees, Agencies, Affiliates/Partners.
+Mas los Lead Getters: Clientes (referidos), Empleados, Agencias, Afiliados/Socios.
 
-## Author
+## Autor
 
 **High Value LLC** — [@soynicolassosa](https://instagram.com/soynicolassosa)
 
-Built with frameworks from Alex Hormozi's Acquisition.com book series.
+Construido con los frameworks de la serie de libros Acquisition.com de Alex Hormozi.
 
-## License
+## Licencia
 
 MIT
